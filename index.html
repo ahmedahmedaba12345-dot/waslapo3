@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waslaqo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <header id="header"></header>
+  <main>
+    <section class="hero">
+      <h1 data-i18n="hero"></h1>
+      <p data-i18n="sub"></p>
+      <form class="search" action="places.html">
+        <input name="q" data-i18n-ph="ph">
+        <button class="btn primary" data-i18n="search"></button>
+      </form>
+      <a class="btn primary" href="places.html?nearest=1" data-i18n="nearest"></a>
+    </section>
+    <div class="container">
+      <div class="grid four" id="categories"></div>
+      <h2 data-i18n="top"></h2>
+      <div class="grid three" id="top"></div>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

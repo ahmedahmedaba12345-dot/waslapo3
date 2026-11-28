@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waslaqo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="tow">
+  <header id="header"></header>
+  <main>
+    <div class="container">
+      <h1 data-i18n="towTitle"></h1>
+      <p class="muted" data-i18n="towSub"></p>
+      <div class="split">
+        <form class="card form" id="towForm">
+          <label><span data-i18n="name"></span><input name="name" required></label>
+          <label><span data-i18n="phone"></span><input name="phone" type="tel" pattern="01[0-9]{9}" required placeholder="01XXXXXXXXX"></label>
+          <label><span data-i18n="car"></span><input name="car" required></label>
+          <label><span data-i18n="location"></span><input name="location" required></label>
+          <button type="button" class="btn outline" id="gps" data-i18n="gps"></button>
+          <label><span data-i18n="destination"></span><input name="destination" required></label>
+          <label><span data-i18n="truck"></span><select name="truck_id" required></select></label>
+          <button class="btn primary" data-i18n="request"></button>
+          <p class="message"></p>
+        </form>
+        <div>
+          <div id="map"></div>
+          <p id="status" class="muted"></p>
+          <div class="list" id="trucks"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer id="footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/tow.js"></script>
+</body>
+</html>
